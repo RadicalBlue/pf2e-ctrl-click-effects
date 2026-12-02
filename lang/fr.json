@@ -1,0 +1,8 @@
+{
+    "pf2e-ctrl-click-effects": {
+        "ButtonTooltip": "Appliquer aux jetons sélectionés",
+        "PersistentDamageError": "PF2e Ctrl Click Effects : une erreur inattendue s'est produite lors de l'ajout des dégâts persistants : tous les dégâts doivent être persistants",
+        "SettingsAppendHint": "Ajoute un bouton aux effets dans le chat et aux liens des conditions que vous pouvez cliquez afin de les appliquer sans avoir besoin d'appuyer la touche raccourcis",
+        "SettingsAppendName": "Ajouter le bouton Appliquer aux jetons sélectionés"
+    }
+}
